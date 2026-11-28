@@ -1,0 +1,6 @@
+{
+  "name": "NexusCore Autonomous Agent Orchestrator",
+  "description": "High-performance autonomous multi-agent orchestration platform supporting up to 1,000 concurrent agents, decentralized task registry, duplicate prevention, and persistent state recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
